@@ -1,0 +1,302 @@
+.contact-banner {
+  position: relative;
+  background-image: url('Banner.png');
+  background-size: cover;
+  background-position: center right;
+  height: 280px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.contact-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.25),
+    rgba(0,0,0,0.05)
+  );
+}
+
+.contact-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+}
+
+.contact-content h1 {
+  color: #fff;
+  font-size: 42px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-banner {
+    height: 200px;
+  }
+  .contact-content {
+    padding-left: 30px;
+  }
+  .contact-content h1 {
+    font-size: 28px;
+  }
+}
+
+.contact-wrapper{
+  padding:60px 0;
+}
+
+.form-label{
+  font-size:13px;
+  margin-bottom:4px;
+}
+
+.form-control{
+  background:#fdf3e9;
+  border:1px solid #999;
+  border-radius:4px;
+  font-size:14px;
+}
+
+textarea.form-control{
+  height:140px;
+  resize:none;
+}
+
+.accept-row{
+  font-size:13px;
+  margin-top:10px;
+}
+
+.submit-btn{
+  margin-top:12px;
+  padding:6px 18px;
+  border:1px solid #777;
+  background:#fff;
+  font-size:14px;
+}
+
+.info-box{
+  padding-left:60px;
+}
+
+.info-title{
+  font-size:18px;
+  font-weight:500;
+}
+
+.info-value{
+  font-size:18px;
+  margin-top:6px;
+}
+
+.divider{
+  height:1px;
+  background:#ccc;
+  margin:30px 0;
+}
+
+.whatsapp-btn{
+  background:#5cd56a;
+  color:#fff;
+  border:none;
+  padding:8px 20px;
+  font-size:13px;
+}
+
+@media (max-width:768px){
+  .info-box{
+    padding-left:0;
+    margin-top:40px;
+  }
+}
+.map-section{
+  position: relative;
+  background-image: url('https://maps.wikimedia.org/img/osm-intl,13,40.6782,-73.9442,800x350.png');
+  background-size: cover;
+  background-position: center;
+  height: 260px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Marker bubble */
+.map-marker{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #3f454a;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+/* Marker tail */
+.map-marker::after{
+  content:"";
+  position:absolute;
+  bottom:-8px;
+  left:50%;
+  transform:translateX(-50%);
+  border-width:8px 8px 0 8px;
+  border-style:solid;
+  border-color:#3f454a transparent transparent transparent;
+}
+
+.marker-icon{
+  background:#2ed6c5;
+  color:#fff;
+  width:28px;
+  height:28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .map-section{
+    height:200px;
+  }
+  .map-marker{
+    font-size:13px;
+    padding:8px 14px;
+  }
+}
+.map-container{
+  position: relative;
+  height: 260px;
+  background: url("Banner.png");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Marker bubble */
+.marker{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #3e4348;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+/* Marker tail */
+.marker::after{
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid #3e4348;
+}
+
+.marker-icon{
+  width: 28px;
+  height: 28px;
+  background: #2fd6c4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px){
+  .map-container{
+    height: 200px;
+  }
+  .marker{
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+.map-wrapper{
+  position: relative;
+  height: 260px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Google map iframe */
+.map-wrapper iframe{
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Marker bubble */
+.marker{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #3e4348;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  z-index: 10;
+}
+
+/* Marker tail */
+.marker::after{
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid #3e4348;
+}
+
+.marker-icon{
+  width: 28px;
+  height: 28px;
+  background: #2fd6c4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px){
+  .map-wrapper{
+    height: 200px;
+  }
+  .marker{
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}

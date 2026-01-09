@@ -1,0 +1,88 @@
+
+.top-bar{
+    background:#e7ded5;
+    padding:10px 0;
+    text-align:center;
+    font-size:14px;
+    color:#777;
+}
+
+.success-icon{
+    width:70px;
+    height:70px;
+    background:#dff6e8;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:30px auto 10px;
+}
+
+.success-icon i{
+    font-size:36px;
+    color:#22c55e;
+}
+
+.card-box{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.info-box{
+    background:#faf7f3;
+    border-radius:12px;
+    padding:15px;
+    display:flex;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.info-icon{
+    width:40px;
+    height:40px;
+    border-radius:10px;
+    background:#f1e3d9;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.steps span{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.steps b{
+    width:22px;
+    height:22px;
+    background:#f1e3d9;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:10px;
+    font-size:12px;
+}
+
+.btn-main{
+    background:#e9c7b0;
+    border:none;
+    color:#fff;
+    padding:12px;
+    border-radius:10px;
+    width:100%;
+}
+
+.btn-outline{
+    border:1px solid #ddd;
+    padding:12px;
+    border-radius:10px;
+    width:100%;
+}
+.container62
+{
+    margin-bottom: 40px;
+}

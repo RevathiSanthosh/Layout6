@@ -1,0 +1,181 @@
+
+    .blog-header {
+      background-color: #fbf3e8;
+      padding: 40px 15px;
+    }
+
+    .breadcrumb-text {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .breadcrumb-text span {
+      font-weight: 600;
+      color: #000;
+    }
+
+    .meta-info {
+      margin-top: 25px;
+      text-align: center;
+    }
+
+    .meta-info p {
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .meta-info .category {
+      font-weight: 500;
+    }
+
+    @media (max-width: 576px) {
+      .breadcrumb-text {
+        font-size: 13px;
+        text-align: center;
+      }
+    }
+    
+    .perfume-section {
+      background-color: #fbf3e8;
+      padding: 60px 15px;
+    }
+
+    .perfume-wrapper {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .perfume-image {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .perfume-section {
+        padding: 40px 10px;
+      }
+    }
+     .content-section {
+      padding: 60px 15px;
+    }
+
+    .content-section p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 30px 0 15px;
+    }
+
+    .image-box img {
+      width: 100%;
+      border-radius: 4px;
+    }
+
+    .right-content h5 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .right-content {
+      padding-left: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .right-content {
+        padding-left: 0;
+        margin-top: 25px;
+      }
+    }
+    .editorial-section{
+  padding:60px 15px;
+}
+
+.editorial-section h5{
+  font-weight:600;
+  margin-top:20px;
+  margin-bottom:10px;
+}
+
+.editorial-section p{
+  font-size:15px;
+  line-height:1.7;
+  color:#333;
+}
+
+.perfume-img{
+  width:100%;
+  border-radius:6px;
+}
+
+.signature{
+  margin-top:30px;
+  font-size:14px;
+}
+
+@media(max-width:768px){
+  .image-column{
+    margin-top:30px;
+  }
+}
+.post-nav{
+  padding:30px 15px;
+  border-top:1px solid rgba(0,0,0,0.08);
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.nav-link-custom{
+  color:#222;
+  text-decoration:none;
+  font-size:14px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.nav-link-custom:hover{
+  text-decoration:underline;
+}
+
+.share-text{
+  font-size:13px;
+  margin-bottom:8px;
+  color:#444;
+}
+
+.social-icons a{
+  width:34px;
+  height:34px;
+  background:#111;
+  color:#fff;
+  border-radius:50%;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 5px;
+  font-size:14px;
+  text-decoration:none;
+}
+
+.social-icons a:hover{
+  opacity:0.85;
+}
+
+@media(max-width:768px){
+  .post-nav .row{
+    text-align:center;
+  }
+
+  .left-nav,.right-nav{
+    margin-bottom:15px;
+    justify-content:center;
+  }
+}
